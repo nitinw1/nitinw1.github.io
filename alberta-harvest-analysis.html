@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alberta Big Game Harvest Analysis — Elk, Deer &amp; Moose, 2016–2025</title>
+<title>Alberta Big Game Harvest Analysis: Elk, Deer &amp; Moose, 2016–2025</title>
 <meta name="description" content="An interactive data analysis of Alberta's resident hunter harvest for elk, white-tailed deer and moose: ten seasons of provincial totals (2016–2025) plus unit-level detail for 2023–2025 across 300+ Wildlife Management Units. Success rates, hunter-pressure modelling, species distribution, sex-selection bias, licence mapping, CWD surveillance and a 2026 outlook.">
-<meta property="og:title" content="Alberta Big Game Harvest Analysis — Elk, Deer &amp; Moose, 2016–2025">
+<meta property="og:title" content="Alberta Big Game Harvest Analysis: Elk, Deer &amp; Moose, 2016–2025">
 <meta property="og:description" content="650,000 harvested animals across ten seasons and three species: success rates, hunter pressure, species tilt, sex-ratio analysis, zone maps, chronic wasting disease and a 2026 outlook.">
 <meta property="og:type" content="article">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
@@ -237,7 +237,7 @@ button.mini{font-size:12px;padding:5px 10px}
 .dash-grid>*{min-width:0}
 .stats>*,.cards>*{min-width:0}
 @media (max-width:820px){.dash-grid{grid-template-columns:minmax(0,1fr)}.dash-bar{position:static}}
-/* phones: stack the nav into two rows like the bear page — brand + Dashboard
+/* phones: stack the nav into two rows like the bear page, brand + Dashboard
    on top, the link/dropdown row full width below. The five top-level items fit
    one line, so dropdowns still expand downward without clipping. */
 @media (max-width:760px){
@@ -246,7 +246,7 @@ button.mini{font-size:12px;padding:5px 10px}
   nav .brand{font-size:13px;margin-right:auto}
   nav .brand span{display:none}
   nav a.cta{padding:5px 10px;font-size:12px;flex:none}
-  /* five items on one line — tight padding so they fit ~360px without a scroll
+  /* five items on one line, tight padding so they fit ~360px without a scroll
      container, which keeps the dropdown menus able to expand downward */
   .navlinks{order:2;flex:0 0 100%;min-width:100%;flex-wrap:nowrap;justify-content:space-between;
     gap:1px;padding:0 0 8px}
@@ -345,14 +345,13 @@ table.data tbody tr{cursor:pointer}
 <header class="hero"><div class="wrap">
   <div class="kicker">Wildlife data analysis · Alberta, Canada</div>
   <h1>What 650,000 harvested animals reveal about Alberta's big game</h1>
-  <p class="lede">Three species — elk, white-tailed deer and moose — across ten hunting seasons. Modelling
+  <p class="lede">Three species, elk, white-tailed deer and moose, across ten hunting seasons. Modelling
   hunter pressure, species distribution, sex-selection bias, disease surveillance, and the gap between where
   animals are abundant and where hunters actually succeed.</p>
   <div class="byline">
-    <strong>Scope, precisely.</strong> Provincial totals cover <strong>2016–2025</strong> for all three species
-    — about 650,000 animals — and drive the ten-season trend analysis. Unit-level detail, which drives the
+    <strong>Scope, precisely.</strong> Provincial totals cover <strong>2016–2025</strong> for all three species (about 650,000 animals) and drive the ten-season trend analysis. Unit-level detail, which drives the
     dashboard, maps and every per-WMU figure, covers <strong>2023, 2024 and 2025</strong> for all three species
-    across more than 300 Wildlife Management Units — about 210,000 animals. Disease figures are the
+    across more than 300 Wildlife Management Units, about 210,000 animals. Disease figures are the
     <strong>2025–26</strong> CWD surveillance season, compared against 2024–25. Season structure and licence
     classification come from the <strong>2026</strong> regulations. The 2026 outlook is a projection: no 2026
     harvest data exists yet.
@@ -402,15 +401,15 @@ table.data tbody tr{cursor:pointer}
     <div class="card">
       <span class="badge ok">Same decline, opposite cause</span>
       <h3>Moose is the control case</h3>
-      <p style="font-size:14px;color:var(--ink-2);margin:0">Moose harvest fell 33% from its 2020 peak — but
+      <p style="font-size:14px;color:var(--ink-2);margin:0">Moose harvest fell 33% from its 2020 peak, but
       with both sexes down about 31% and a flat antlerless share all decade. Deer and elk fell because
       antlerless tags were cut; moose fell across the board. Sex composition is what tells the two apart.</p>
     </div>
     <div class="card">
       <span class="badge deer">Outliers</span>
       <h3>Two units break every rule</h3>
-      <p style="font-size:14px;color:var(--ink-2);margin:0">WMU 732 — CFB Suffield — posted 98% elk success on
-      320 animals, and WMU 728/730 — CFB Wainwright — posted 73% deer success. Both are controlled
+      <p style="font-size:14px;color:var(--ink-2);margin:0">WMU 732 (CFB Suffield) posted 98% elk success on
+      320 animals, and WMU 728/730 (CFB Wainwright) posted 73% deer success. Both are controlled
       military-base draws: statistical artifacts of restricted access, not habitat quality.</p>
     </div>
   </div>
@@ -426,7 +425,7 @@ table.data tbody tr{cursor:pointer}
       <h3>Source structure</h3>
       <p>Each report gives, per Wildlife Management Unit: male, female and young counts, a total, and an
       estimated hunter success percentage. These are survey estimates, so small counts carry wide error bars.</p>
-      <p>Some rows are <em>licence groupings</em> rather than single units — <code>124/128/142/144/148/150</code>,
+      <p>Some rows are <em>licence groupings</em> rather than single units: <code>124/128/142/144/148/150</code>,
       for example, where one special licence spans several WMUs. They count toward provincial totals but are
       excluded from per-unit joins, since they cannot be attributed to one geography.</p>
       <h3>Derived: estimated hunter count</h3>
@@ -445,7 +444,7 @@ table.data tbody tr{cursor:pointer}
       Female class for females alone.</p>
       <h3>Derived: sex ratio</h3>
       <p>Males per 100 females, <code>(male ÷ female) × 100</code>. A <em>harvest</em> ratio, not a population
-      ratio — it reflects tag policy as much as herd composition. Units with zero females are undefined and
+      ratio: it reflects tag policy as much as herd composition. Units with zero females are undefined and
       excluded.</p>
       <h3>Statistics</h3>
       <p>Correlations are Pearson coefficients over units with non-zero harvest in both species. Medians use a
@@ -457,7 +456,7 @@ table.data tbody tr{cursor:pointer}
     <h4>Data coverage</h4>
     <p><strong>Per unit:</strong> three species × three seasons (2023–2025), ~210,000 animals. Drives the
     dashboard, maps and every per-WMU figure. <strong>Provincial totals:</strong> three species × ten seasons
-    (2016–2025), ~650,000 animals. Drives the trend section only — the older reports were parsed for totals,
+    (2016–2025), ~650,000 animals. Drives the trend section only. The older reports were parsed for totals,
     not per unit.</p>
     <p>Every report shares one row shape (<code>WMU, male, female, young, total, success%</code>), so adding a
     season means dropping in one array; the controls, columns and charts rebuild from whatever is loaded. Prose
@@ -477,7 +476,7 @@ table.data tbody tr{cursor:pointer}
 <section id="province"><div class="wrap">
   <div class="sec-head">
     <h2>Province-wide picture</h2>
-    <p>Three species, three entirely different harvest structures — and the sex composition is what separates
+    <p>Three species, three entirely different harvest structures, and the sex composition is what separates
     them.</p>
   </div>
 
@@ -515,7 +514,7 @@ table.data tbody tr{cursor:pointer}
   <div class="sec-head">
     <h2>Ten seasons of harvest</h2>
     <p>Provincial totals for all three species from 2016 to 2025, extracted from ten years of annual reports.
-    Long enough to separate a policy cycle from a one-off — and it reframes what a single season appears to
+    Long enough to separate a policy cycle from a one-off, and it reframes what a single season appears to
     say.</p>
   </div>
 
@@ -525,7 +524,7 @@ table.data tbody tr{cursor:pointer}
     <div class="chart-title">Total harvest by species, 2016–2025</div>
     <div class="chart-note">Deer harvest is roughly five times elk and moose, so a linear axis would flatten
     the smaller two into nothing. This uses a <strong>logarithmic vertical axis</strong> so all three shapes
-    stay readable — read the direction and steepness of each line, not the vertical gaps between them.
+    stay readable: read the direction and steepness of each line, not the vertical gaps between them.
     Every species peaks between 2020 and 2023 and declines afterward.</div>
     <div class="chart-box" style="height:360px"><canvas id="chTrendTotal"></canvas></div>
   </div>
@@ -533,7 +532,7 @@ table.data tbody tr{cursor:pointer}
   <div class="chart-block">
     <div class="chart-title">Male vs female harvest, ten seasons</div>
     <div class="chart-note">Solid lines are males, dashed are females. Male harvest is remarkably stable
-    across a decade. Female harvest swings violently — and that is the signature of tag policy, not
+    across a decade. Female harvest swings violently, and that is the signature of tag policy, not
     biology.</div>
     <div class="chart-box" style="height:400px"><canvas id="chTrendSex"></canvas></div>
   </div>
@@ -546,24 +545,24 @@ table.data tbody tr{cursor:pointer}
   </div>
 
   <div class="callout">
-    <h4>The antlerless cycle — and a correction to the single-season reading</h4>
+    <h4>The antlerless cycle and a correction to the single-season reading</h4>
     <p>From 2025 alone you would conclude hunters ignore antlerless deer: bucks were 69% of the harvest. Ten
     seasons say otherwise. The antlerless share ran 37–45% through 2016–19, was loosened to 49% in 2020, peaked
     at <strong>57% in 2022–23</strong>, then collapsed to <strong>31% in 2025, the lowest in the
     decade</strong>. Meanwhile male harvest sat between 22,000 and 30,000 every single year with no trend. Buck
     harvest is a constant; doe harvest is a policy dial, and the 40% drop from the 2023 peak came almost
     entirely through it.</p>
-    <p><strong>The species then separate cleanly.</strong> Elk follows the same pattern — antlerless share 43%
+    <p><strong>The species then separate cleanly.</strong> Elk follows the same pattern: antlerless share 43%
     in 2019, 63% in 2024, 53% now. Moose does not: flat at 34–38% all decade, because antlerless moose has
     always been tightly drawn. Yet moose still fell 33% from its 2020 peak, with both sexes down 31% in
-    lockstep. Same headline decline, opposite cause — one is allocation, the other is the herd or the effort.
+    lockstep. Same headline decline, opposite cause: one is allocation, the other is the herd or the effort.
     No single season can tell those apart.</p>
   </div>
 
   <div class="prose">
     <p>This matters for anyone reading a single year's report as a measure of animal abundance. A unit whose
     harvest halved between 2024 and 2025 most likely lost its cow or doe draws, not its animals. The dashboard
-    below lets you check any unit across all three seasons at once — click any row or bar to open its
+    below lets you check any unit across all three seasons at once: click any row or bar to open its
     multi-season history.</p>
   </div>
 </div></section>
@@ -576,13 +575,13 @@ table.data tbody tr{cursor:pointer}
 
   <div class="callout gold">
     <h4>The model, in four steps</h4>
-    <p>No 2026 harvest data exists yet — the season opens in September 2026 and the survey publishes around
-    March 2027 — so this is a forecast, built on three seasons of per-unit data:</p>
+    <p>No 2026 harvest data exists yet: the season opens in September 2026 and the survey publishes around
+    March 2027, so this is a forecast, built on three seasons of per-unit data:</p>
     <ol style="font-size:14.5px;color:var(--ink-2);margin:0 0 12px;padding-left:22px">
-      <li><strong>Recency-weighted baseline</strong> — 2025 weighted 3, 2024 weighted 2, 2023 weighted 1.</li>
-      <li><strong>Fitted slope</strong> — ordinary least squares across the three seasons.</li>
-      <li><strong>Volatility</strong> — mean absolute year-over-year change as a share of the mean.</li>
-      <li><strong>Volatility-weighted shrinkage</strong> — the projection blends the trend with the most
+      <li><strong>Recency-weighted baseline</strong>: 2025 weighted 3, 2024 weighted 2, 2023 weighted 1.</li>
+      <li><strong>Fitted slope</strong>: ordinary least squares across the three seasons.</li>
+      <li><strong>Volatility</strong>: mean absolute year-over-year change as a share of the mean.</li>
+      <li><strong>Volatility-weighted shrinkage</strong>: the projection blends the trend with the most
       recent actual season, weighted by <code>1 − volatility</code>. Stable units keep their trend; noisy
       units get pulled back toward what actually happened.</li>
     </ol>
@@ -620,14 +619,14 @@ table.data tbody tr{cursor:pointer}
   <div class="stats" id="outlookStats"></div>
 
   <div class="chart-block">
-    <div class="chart-title" id="outlookTitle">Projected 2026 harvest — top 20 units</div>
+    <div class="chart-title" id="outlookTitle">Projected 2026 harvest: top 20 units</div>
     <div class="chart-note">The hollow outlined bar is the actual 2025 harvest, for reference. The solid bar
     is the 2026 projection, coloured by confidence. Click any bar for that unit's season-by-season detail.</div>
     <div class="legend">
       <span class="k"><span class="sw" style="background:transparent;border:1.5px solid var(--ink-3)"></span>actual 2025</span>
-      <span class="k"><span class="sw" style="background:var(--ok)"></span>projected — high confidence</span>
+      <span class="k"><span class="sw" style="background:var(--ok)"></span>projected: high confidence</span>
       <span class="k"><span class="sw" style="background:var(--gold)"></span>medium</span>
-      <span class="k"><span class="sw" style="background:var(--ink-3)"></span>low — treat as noise</span>
+      <span class="k"><span class="sw" style="background:var(--ink-3)"></span>low: treat as noise</span>
     </div>
     <div class="chart-box" style="height:640px"><canvas id="chOutlook"></canvas></div>
   </div>
@@ -637,14 +636,14 @@ table.data tbody tr{cursor:pointer}
   </div>
   <p style="font-size:12.5px;color:var(--ink-3);margin-top:12px">Projected success is the recency-weighted
   average success rate, which assumes licence structure holds. That assumption is the model's biggest
-  weakness — a single change to a unit's antlerless draw can move its harvest by more than this projection
+  weakness: a single change to a unit's antlerless draw can move its harvest by more than this projection
   ever would.</p>
 
   <div class="callout">
     <h4>What would actually change these numbers</h4>
     <p>The ten-season record shows antlerless allocation moving 20 percentage points inside three years. That
     single lever swamps everything in this model, so the draw booklet tells you more about 2026 than any trend
-    line does. Trust the high-confidence rows — large, stable harvests on unchanged licence structure — and
+    line does. Trust the high-confidence rows, large, stable harvests on unchanged licence structure, and
     treat the rest as a starting point.</p>
   </div>
 </div></section>
@@ -671,7 +670,7 @@ table.data tbody tr{cursor:pointer}
   </div>
 
   <div class="chart-block">
-    <div class="chart-title">Species tilt — which animal actually comes out of each unit</div>
+    <div class="chart-title">Species tilt: which animal actually comes out of each unit</div>
     <div class="chart-note">Each bar shows how far a unit leans from an even split. Bars to the right are
     elk country; bars to the left are deer country. A bar reaching the far edge means essentially all of one
     species and none of the other. Units with at least 150 combined animals; hover for real counts.</div>
@@ -688,7 +687,7 @@ table.data tbody tr{cursor:pointer}
 
   <div class="prose">
     <p>The Peace region and the Grande Prairie units form a contiguous block of elk-dominant country. The
-    Rocky Mountain House belt is the mirror image — enormous deer harvests with almost no elk taken at all,
+    Rocky Mountain House belt is the mirror image, enormous deer harvests with almost no elk taken at all,
     despite sharing similar latitude and forest cover.</p>
     <p>The practical implication for anyone planning a hunt: a unit's reputation for one species carries
     almost no information about the other. Units that are genuinely strong for both are rare enough to be
@@ -699,7 +698,7 @@ table.data tbody tr{cursor:pointer}
 <section id="sex"><div class="wrap">
   <div class="sec-head">
     <h2>Sex-ratio analysis</h2>
-    <p>Males harvested per 100 females — a direct readout of tag policy and hunter selection.</p>
+    <p>Males harvested per 100 females: a direct measure of tag policy and hunter selection.</p>
   </div>
 
   <div class="chart-block">
@@ -721,7 +720,7 @@ table.data tbody tr{cursor:pointer}
     <p>Where elk ratios fall below 100, cow draws are doing heavy lifting to suppress growth. Where they climb
     into the hundreds, the unit is effectively antlered-only and the herd is being allowed to grow. Read the
     ratio and you can usually infer the tag structure without opening the draw booklet.</p>
-    <p>Deer ratios swing just as widely — 36 to 2,600 across the province in 2025 — but for a different reason.
+    <p>Deer ratios swing just as widely, 36 to 2,600 across the province in 2025, but for a different reason.
     Elk spread reflects where cow draws exist; deer spread reflects <em>how many</em> antlerless tags were
     issued that year, a number the ten-season view shows moving sharply. Both are policy signals, but elk's is
     structural and deer's is a dial being turned.</p>
@@ -744,7 +743,7 @@ table.data tbody tr{cursor:pointer}
   <div class="chart-block">
     <div class="chart-title">Distribution of success rates</div>
     <div class="chart-note">Units with harvest above 50 animals, binned in 5-point intervals. Moose sits
-    highest, deer in the middle, elk lowest — a draw-restricted species with few tags produces high success per
+    highest, deer in the middle, elk lowest: a draw-restricted species with few tags produces high success per
     hunter. The lone elk unit above 95% is a controlled military-base draw.</div>
     <div class="legend">
       <span class="k"><span class="sw" style="background:var(--elk)"></span>Elk</span>
@@ -795,7 +794,7 @@ table.data tbody tr{cursor:pointer}
 <section id="calgary"><div class="wrap">
   <div class="sec-head">
     <h2>Case study: the Calgary catchment</h2>
-    <p>Applying the analysis to a practical question — which units within roughly two and a half hours of a
+    <p>Applying the analysis to a practical question: which units within roughly two and a half hours of a
     major city actually reward the drive.</p>
   </div>
 
@@ -807,7 +806,7 @@ table.data tbody tr{cursor:pointer}
   </div>
 
   <figure>
-    <div class="chart-title">Habitat and movement schematic — WMU 312</div>
+    <div class="chart-title">Habitat and movement schematic: WMU 312</div>
     <div class="chart-note">Illustrative geography of the highest-performing nearby unit. Not to survey
     scale; concentration areas are inferred from terrain, drainage and forest-edge structure rather than
     from telemetry.</div>
@@ -819,7 +818,7 @@ table.data tbody tr{cursor:pointer}
       <rect x="0" y="20" width="108" height="600" rx="4" fill="#639922" opacity=".22"/>
       <line x1="108" y1="20" x2="108" y2="620" stroke="#6f9e3a" stroke-width="1.5" stroke-dasharray="6 4"/>
       <text x="54" y="320" font-size="11" fill="#8fc45a" text-anchor="middle"
-        transform="rotate(-90 54 320)">Forest reserve — public land, bedding cover</text>
+        transform="rotate(-90 54 320)">Forest reserve, public land, bedding cover</text>
       <ellipse cx="162" cy="118" rx="66" ry="56" fill="#BA7517" opacity=".3"/>
       <ellipse cx="192" cy="372" rx="86" ry="130" fill="#BA7517" opacity=".3"/>
       <ellipse cx="186" cy="548" rx="76" ry="50" fill="#BA7517" opacity=".3"/>
@@ -864,7 +863,7 @@ table.data tbody tr{cursor:pointer}
       </g>
     </svg>
     <figcaption>The productive band in this unit is the interface between public forest cover to the west and
-    agricultural feed to the east — animals bed in timber and move onto hay meadows and cutlines at first and
+    agricultural feed to the east: animals bed in timber and move onto hay meadows and cutlines at first and
     last light. Harvest concentrates along that seam rather than deep in either land type.</figcaption>
   </figure>
 </div></section>
@@ -872,14 +871,14 @@ table.data tbody tr{cursor:pointer}
 <section id="units"><div class="wrap">
   <div class="sec-head">
     <h2>Three-unit comparison</h2>
-    <p>A foothills unit, a mountain unit and an urban-fringe unit — chosen because they fail and succeed for
+    <p>A foothills unit, a mountain unit and an urban-fringe unit, chosen because they fail and succeed for
     completely different reasons.</p>
   </div>
 
   <div class="cards">
     <div class="card hi">
       <span class="badge elk">Best combined odds</span>
-      <h3>WMU 312 — Sundre / Water Valley</h3>
+      <h3>WMU 312: Sundre / Water Valley</h3>
       <table>
         <tr><td>Elk harvest</td><td>292 @ 26%</td></tr>
         <tr><td>Deer harvest</td><td>648 @ 40%</td></tr>
@@ -892,7 +891,7 @@ table.data tbody tr{cursor:pointer}
     </div>
     <div class="card">
       <span class="badge ok">Unrestricted access</span>
-      <h3>WMU 402 — Livingstone</h3>
+      <h3>WMU 402: Livingstone</h3>
       <table>
         <tr><td>Elk harvest</td><td>56 @ 7%</td></tr>
         <tr><td>Deer harvest</td><td>94 @ 16%</td></tr>
@@ -905,7 +904,7 @@ table.data tbody tr{cursor:pointer}
     </div>
     <div class="card">
       <span class="badge gold">Archery only</span>
-      <h3>WMU 212 — Calgary fringe</h3>
+      <h3>WMU 212: Calgary fringe</h3>
       <table>
         <tr><td>Elk harvest</td><td>135 @ 20%</td></tr>
         <tr><td>Deer harvest</td><td>107 @ 22%</td></tr>
@@ -927,12 +926,12 @@ table.data tbody tr{cursor:pointer}
 
   <div class="prose">
     <p><strong>WMU 402's 7% is not comparable to WMU 312's 26%.</strong> Ninety-five percent of the elk taken
-    in 402 were bulls, because antlerless there is draw-restricted — so that figure approximates a pure
+    in 402 were bulls, because antlerless there is draw-restricted, so that figure approximates a pure
     bull-hunting success rate. In 312, bulls were only 60% of harvest, meaning cow draws inflate the headline
     number. Adjusting roughly for that composition narrows the gap from nearly four-fold to closer to
     two-fold.</p>
     <p><strong>WMU 212 is the structural outlier.</strong> It is archery-only, which suppresses participation,
-    yet returns 20% elk success — high for bowhunting. Its 49% male share confirms that antlerless elk are
+    yet returns 20% elk success, high for bowhunting. Its 49% male share confirms that antlerless elk are
     being taken freely on general licences rather than draws. The constraint is not animals or regulation but
     land: it is the ring of private property around a million-person city.</p>
     <p><strong>Season length is a weak predictor of outcome.</strong> 402 offers double the general rifle
@@ -961,8 +960,8 @@ table.data tbody tr{cursor:pointer}
         <tr><td>400, 402</td><td style="text-align:left">Elk, antlered 3-point+</td><td style="text-align:left">Sep 1 – Sep 16</td><td style="text-align:left">Sep 17 – Nov 30</td><td style="text-align:left">General</td></tr>
         <tr><td>400, 402</td><td style="text-align:left">Elk, antlerless</td><td style="text-align:left">Sep 1 – Sep 16</td><td style="text-align:left">Sep 17 – Nov 30</td><td style="text-align:left">Draw</td></tr>
         <tr><td>400, 402</td><td style="text-align:left">White-tailed deer, antlerless</td><td style="text-align:left">Sep 1 – Sep 23</td><td style="text-align:left">Nov 1 – Nov 15</td><td style="text-align:left">General</td></tr>
-        <tr><td>212</td><td style="text-align:left">Elk, antlered + antlerless</td><td style="text-align:left">Sep 1 – Nov 30</td><td style="text-align:left">—</td><td style="text-align:left">General</td></tr>
-        <tr><td>212</td><td style="text-align:left">White-tailed deer, antlered + antlerless</td><td style="text-align:left">Sep 1 – Nov 30</td><td style="text-align:left">—</td><td style="text-align:left">General</td></tr>
+        <tr><td>212</td><td style="text-align:left">Elk, antlered + antlerless</td><td style="text-align:left">Sep 1 – Nov 30</td><td style="text-align:left">-</td><td style="text-align:left">General</td></tr>
+        <tr><td>212</td><td style="text-align:left">White-tailed deer, antlered + antlerless</td><td style="text-align:left">Sep 1 – Nov 30</td><td style="text-align:left">-</td><td style="text-align:left">General</td></tr>
         <tr><td>214</td><td style="text-align:left">Elk, antlered 3-point+</td><td style="text-align:left">Sep 1 – Oct 24</td><td style="text-align:left">Oct 25 – Nov 30</td><td style="text-align:left">General</td></tr>
         <tr><td>216, 221, 224</td><td style="text-align:left">Elk, antlered 3-point+</td><td style="text-align:left">Sep 1 – Oct 31</td><td style="text-align:left">Nov 1 – Nov 30</td><td style="text-align:left">General</td></tr>
         <tr><td>404–408</td><td style="text-align:left">Elk, antlered 6-point+</td><td style="text-align:left">Sep 9 – Sep 16</td><td style="text-align:left">Sep 17 – Nov 30</td><td style="text-align:left">Draw</td></tr>
@@ -973,7 +972,7 @@ table.data tbody tr{cursor:pointer}
     <h4>Why the 6-point rule matters to the data</h4>
     <p>Mountain units immediately west of the foothills require a six-point minimum on bull elk rather than
     three. That single regulatory difference explains a large share of the success-rate collapse between
-    adjacent 300-series and 400-series units — the animals are present, but far fewer of them are legal.</p>
+    adjacent 300-series and 400-series units. The animals are present, but far fewer of them are legal.</p>
   </div>
 </div></section>
 
@@ -982,7 +981,7 @@ table.data tbody tr{cursor:pointer}
     <h2>Scout the units (WMUs)</h2>
     <p>Every unit, species and loaded season, filterable on every dimension. All figures, charts and the table
     recalculate live. Click any row or bar for a unit's season-by-season detail.
-    <strong>Copy link</strong> encodes the entire view — filters, sort, open unit — into a URL you can send to
+    <strong>Copy link</strong> encodes the entire view (filters, sort, open unit) into a URL you can send to
     someone; <strong>Export CSV</strong> downloads exactly what is on screen.</p>
   </div>
   <div id="data"></div>
@@ -990,7 +989,7 @@ table.data tbody tr{cursor:pointer}
   <div class="ask-box">
     <div class="ask-head">
       <span class="ask-badge">beta</span> Ask in plain English
-      <span class="ask-sub">— a question gets parsed into the filters below and answered from the data</span>
+      <span class="ask-sub">(a question gets parsed into the filters below and answered from the data)</span>
     </div>
     <div class="ask-row">
       <input id="askInput" type="text" autocomplete="off"
@@ -1006,7 +1005,7 @@ table.data tbody tr{cursor:pointer}
     </div>
     <div id="askAnswer" class="ask-answer" hidden></div>
     <p class="ask-note">Prototype: a rules-based parser, running entirely in your browser with no server. In
-    production the parser swaps for a language model behind a small serverless endpoint — the data layer stays
+    production the parser swaps for a language model behind a small serverless endpoint. The data layer stays
     exactly as it is here.</p>
   </div>
 
@@ -1096,7 +1095,7 @@ table.data tbody tr{cursor:pointer}
     <div>
       <div class="chart-title">Harvest vs success</div>
       <div class="chart-note">Bubble area is estimated hunter count. Upper-left is the efficient
-      quadrant — good odds without heavy participation.</div>
+      quadrant, good odds without heavy participation.</div>
       <div class="chart-box" style="height:340px;margin-bottom:18px">
         <canvas id="chExplorerScatter"></canvas></div>
       <div class="chart-title">Composition of selection</div>
@@ -1125,7 +1124,7 @@ table.data tbody tr{cursor:pointer}
 
 <section id="maps"><div class="wrap">
   <div class="sec-head">
-    <h2>Zone maps — licence type and disease status</h2>
+    <h2>Zone maps: licence type and disease status</h2>
     <p>Alberta has no published geospatial layer for Wildlife Management Units on any open CDN, so rather
     than invent coordinates, the province is rendered here two ways: as a regional tile map covering every
     unit, and as a hand-built geographic schematic for the Calgary catchment.</p>
@@ -1151,7 +1150,7 @@ table.data tbody tr{cursor:pointer}
 
   <div class="chart-block">
     <div class="chart-title" id="tileMapTitle">Every Wildlife Management Unit, grouped by ecoregion</div>
-    <div class="chart-note">Tiles are grouped by WMU series and sorted numerically — this is a schematic
+    <div class="chart-note">Tiles are grouped by WMU series and sorted numerically. This is a schematic
     index, not a geographic projection. Hover any tile for detail; click one to filter the data explorer to
     that unit.</div>
     <div id="tileMap" style="background:var(--surface);border:1px solid var(--line);border-radius:12px;
@@ -1160,7 +1159,7 @@ table.data tbody tr{cursor:pointer}
   </div>
 
   <figure>
-    <div class="chart-title">Geographic schematic — the Calgary catchment</div>
+    <div class="chart-title">Geographic schematic: the Calgary catchment</div>
     <div class="chart-note">Approximate relative positions of units within roughly three hours of Calgary,
     coloured by licence type for the selected species and labelled with that species' 2025 harvest and
     success. Dashed arcs are rough drive-time bands. Not to survey scale.</div>
@@ -1182,12 +1181,12 @@ table.data tbody tr{cursor:pointer}
     <div class="prose">
       <h3>Reading the licence categories</h3>
       <ul class="tight">
-        <li><strong>General</strong> — buy over the counter, rifle season available.</li>
-        <li><strong>General, archery only</strong> — no draw required, but no rifle season exists. WMUs 212,
+        <li><strong>General</strong>: buy over the counter, rifle season available.</li>
+        <li><strong>General, archery only</strong>: no draw required, but no rifle season exists. WMUs 212,
         247 and 248 are the notable elk examples.</li>
-        <li><strong>Archery general, rifle by draw</strong> — the dominant parkland pattern. You may hunt with
+        <li><strong>Archery general, rifle by draw</strong>: the dominant parkland pattern. You may hunt with
         a bow on a general licence, but the November rifle season requires a special licence.</li>
-        <li><strong>Draw only</strong> — no general opportunity at all; priority points required.</li>
+        <li><strong>Draw only</strong>: no general opportunity at all; priority points required.</li>
       </ul>
     </div>
     <div class="prose">
@@ -1218,11 +1217,11 @@ table.data tbody tr{cursor:pointer}
   </div>
 
   <div class="chart-block">
-    <div class="chart-title">Prevalence by sex — deer species only</div>
+    <div class="chart-title">Prevalence by sex: deer species only</div>
     <div class="chart-note">Males test positive at markedly higher rates in both deer species: consistent with
     larger home ranges, rut-season contact and longer average time at risk. This chart covers mule deer and
     white-tailed deer only, because Alberta publishes sex-specific <em>tested</em> counts for those two but not
-    for elk or moose — and a prevalence rate needs a denominator. The elk and moose sex data that does exist is
+    for elk or moose, and a prevalence rate needs a denominator. The elk and moose sex data that does exist is
     in the next chart.</div>
     <div class="legend">
       <span class="k"><span class="sw" style="background:var(--deer)"></span>Male</span>
@@ -1232,9 +1231,9 @@ table.data tbody tr{cursor:pointer}
   </div>
 
   <div class="chart-block">
-    <div class="chart-title">Sex split of positive cases — all four species</div>
+    <div class="chart-title">Sex split of positive cases: all four species</div>
     <div class="chart-note">What can be shown for every species: how the confirmed positives divide by sex.
-    Both deer species are strongly male-skewed, as expected. Elk and moose invert it — and for elk that is
+    Both deer species are strongly male-skewed, as expected. Elk and moose invert it, and for elk that is
     exactly what you would predict when the harvest feeding those samples is itself overwhelmingly female.
     Note the moose sample: all 164 moose tested province-wide came from CFB Wainwright, where sampling is
     mandatory on every harvested animal, and 7 were positive. That is a census of one military base, not a
@@ -1248,15 +1247,14 @@ table.data tbody tr{cursor:pointer}
 
   <div class="chart-block">
     <div class="chart-title">Two seasons compared</div>
-    <div class="chart-note">Provincial prevalence fell from 16.2% to 9.7% between 2024–25 and 2025–26 — a
+    <div class="chart-note">Provincial prevalence fell from 16.2% to 9.7% between 2024–25 and 2025–26, a
     sampling artifact, not recovery. Note that elk moves the opposite way, from 3.9% to 9.7%.</div>
     <div class="chart-box" style="height:330px"><canvas id="chCwdTrend"></canvas></div>
   </div>
 
   <div class="callout">
     <h4>The most important caveat in the CWD dataset</h4>
-    <p>Prevalence fell six points in one year, and that is not the disease receding. Testing more than doubled
-    — 2,963 animals to 6,819 — and the added samples were overwhelmingly white-tailed deer from the western
+    <p>Prevalence fell six points in one year, and that is not the disease receding. Testing more than doubled (2,963 animals to 6,819), and the added samples were overwhelmingly white-tailed deer from the western
     frontier: the species and geography least likely to test positive. The province states that prevalence
     continues to rise <em>within</em> units. The denominator changed, not the disease.</p>
   </div>
@@ -1266,7 +1264,7 @@ table.data tbody tr{cursor:pointer}
       <h3>Where the frontier moved</h3>
       <p>Seven units recorded first cases in 2025–26: <strong>222, 300, 316, 320, 322, 503 and 504</strong>.
       The previous season added <strong>221, 247, 306, 505 and 508</strong>. Together those trace a front
-      moving west and north — 316, 320 and 322 are foothills units, and 320 and 322 border 312 and 314, the
+      moving west and north: 316, 320 and 322 are foothills units, and 320 and 322 border 312 and 314, the
       best general-licence country in the province.</p>
       <h3>Species risk ranking</h3>
       <p>Alberta's weighted occurrence figures: male mule deer 1.00, female mule deer 0.40, male whitetail
@@ -1276,18 +1274,18 @@ table.data tbody tr{cursor:pointer}
     <div class="prose">
       <h3>What this means in the field</h3>
       <ul class="tight">
-        <li><strong>Submission is mandatory in 48 units</strong>, including nearly the whole foothills band —
+        <li><strong>Submission is mandatory in 48 units</strong>, including nearly the whole foothills band:
         302 through 316, plus 320, 322, 334, 402 and 404. Hunting those units means planning for a head
         submission, not deciding afterward.</li>
         <li><strong>Do not shoot a deer in the head</strong> if you intend to submit it. The lymph nodes and
         obex are the test tissues and a head shot can destroy both.</li>
-        <li><strong>Record precise kill location</strong> — GPS or section/township/range, not just the unit.
+        <li><strong>Record precise kill location</strong>: GPS or section/township/range, not just the unit.
         The submission is rejected as surveillance data without it.</li>
         <li><strong>Results arrive by email</strong> through an AlbertaRELM account. Heads submitted after
         mid-November are generally not tested until January or February, which is a long time to leave meat
         in a freezer undecided.</li>
         <li><strong>Freezers are seasonal</strong>, roughly mid-October to mid-December, and were removed
-        after the 2025 season in some areas — call the local office ahead rather than assuming.</li>
+        after the 2025 season in some areas: call the local office ahead rather than assuming.</li>
         <li><strong>Carcass disposal matters.</strong> Debone at the kill site where practical and leave the
         remainder there; if you transport it, the remains should be burned, buried or landfilled rather than
         scattered in a new area.</li>
@@ -1302,7 +1300,7 @@ table.data tbody tr{cursor:pointer}
   <div class="chart-block">
     <div class="chart-title">Mandatory deer head submission units</div>
     <div class="chart-note">All 48 units where submission was mandatory in the most recent published
-    programme. Note this list governs <strong>deer</strong> specifically — elk and moose heads are accepted
+    programme. Note this list governs <strong>deer</strong> specifically: elk and moose heads are accepted
     from anywhere in the province but are not covered by the mandatory WMU list, which is why WMU 732 does not
     appear here despite Suffield elk being systematically sampled through the base's own controlled hunt.
     Switch the tile map above to "CWD status" to see these in regional context.</div>
@@ -1310,25 +1308,25 @@ table.data tbody tr{cursor:pointer}
   </div>
 
   <div class="callout">
-    <h4>CFB Suffield — WMU 732 — and the elk signal worth watching</h4>
+    <h4>CFB Suffield (WMU 732) and the elk signal worth watching</h4>
     <p>Suffield is a controlled-access base hunted by draw on fixed dates. In 2025 it produced
-    <strong>320 elk at 98% success</strong>, from 18 bulls against 239 cows and 63 calves — a population
+    <strong>320 elk at 98% success</strong>, from 18 bulls against 239 cows and 63 calves: a population
     reduction executed through hunters, not recreational hunting.</p>
     <p>The disease trend there is the part that stands out. Alberta describes the elk tested in
     <strong>both</strong> of the last two seasons as coming primarily from CFB Suffield, and across that sample
-    elk prevalence went from <strong>3.9% of 232 elk in 2024–25 to 9.7% of 308 elk in 2025–26</strong> — nine
+    elk prevalence went from <strong>3.9% of 232 elk in 2024–25 to 9.7% of 308 elk in 2025–26</strong>, nine
     positives to thirty. Elk prevalence roughly doubled in a single year while the overall provincial figure
     was falling, which is the reverse of the headline.</p>
     <p>Twenty-two of the thirty positives were cows, matching a harvest that is itself overwhelmingly female,
     and the same season recorded the first positive elk ever detected at CFB Wainwright. Alberta does not
-    publish those 30 positives broken out by unit, so the exact Suffield figure is not public — but the
+    publish those 30 positives broken out by unit, so the exact Suffield figure is not public, but the
     direction is not ambiguous.</p>
     <p>A caution that applies to both bases: WMUs 728 and 730 (west and east CFB Wainwright) require CWD
     submission on <em>every</em> harvested animal, and Suffield's controlled draw achieves something close to
     it. So these units are near-censuses while the rest of the province is a voluntary sample. They will
     always look disproportionately represented in the positives, and that is a sampling property, not
     necessarily a disease property. What the two-year elk comparison shows is a rate rising <em>within</em>
-    that same near-census — which is harder to explain away.</p>
+    that same near-census, which is harder to explain away.</p>
   </div>
 
   <div class="callout gold">
@@ -1374,11 +1372,11 @@ table.data tbody tr{cursor:pointer}
       guide.</li>
       <li><strong>Published sex columns do not always sum to the published total.</strong> Male, female and
       young are each estimated independently by the survey, so they can miss the reported total by a few dozen
-      animals — elk 2025 is 36 short, moose 2025 is 10 short, deer 2025 is 5 over. Any percentage on this page
+      animals: elk 2025 is 36 short, moose 2025 is 10 short, deer 2025 is 5 over. Any percentage on this page
       built from the sex columns therefore carries a fraction of a point of imprecision. Unit row sums
       <em>do</em> reconcile to the published totals, which is what the integrity check verifies.</li>
       <li><strong>Some published success rates exceed 100%.</strong> Several multi-unit elk licence rows and
-      the CFB Suffield draw report rates above 100% — 131% and 134% in the 2024 and 2023 elk reports. These are
+      the CFB Suffield draw report rates above 100%: 131% and 134% in the 2024 and 2023 elk reports. These are
       survey-estimation artifacts: the modelled harvest exceeds the modelled number of licence holders, which
       happens with small samples and multi-tag authorizations. The figures are reproduced exactly as published
       rather than silently capped, but they make the derived hunter counts for those rows meaningless.</li>
@@ -1386,7 +1384,7 @@ table.data tbody tr{cursor:pointer}
       trend analysis, but unit-level detail exists here for 2023–2025 only. So statements about Alberta as a
       whole rest on ten years; statements about an individual WMU rest on three.</li>
       <li><strong>The 2026 outlook is a forecast built on three points per unit.</strong> Its central
-      assumption — that licence structure holds — is exactly what the ten-season record shows changing by 20
+      assumption, that licence structure holds, is exactly what the ten-season record shows changing by 20
       percentage points inside three years. Treat low-confidence rows as noise.</li>
     </ul>
   </div>
@@ -1400,7 +1398,7 @@ table.data tbody tr{cursor:pointer}
   </div>
   <div class="chart-block" style="margin-top:0">
     <div class="chart-note">For each species and season, the sum of all unit rows is compared against the
-    "estimated total" line printed in the source report. This table is generated live from the embedded data —
+    "estimated total" line printed in the source report. This table is generated live from the embedded data:
     if a figure were mistyped, it would surface here rather than sitting silently inside a chart.</div>
     <div class="tbl-scroll"><table class="data" id="integrityTable"></table></div>
     <p id="integrityNote" style="font-size:13px;color:var(--ink-3);line-height:1.65;margin:12px 0 0"></p>
@@ -1410,20 +1408,17 @@ table.data tbody tr{cursor:pointer}
 <footer><div class="wrap">
   <p style="color:var(--ink-2)">Built as a data-analysis exercise on public wildlife-management records. All
   harvest figures are survey estimates published by the Government of Alberta; all regulatory and disease
-  figures are quoted from the sources below. Nothing here substitutes for the current regulations — season
+  figures are quoted from the sources below. Nothing here substitutes for the current regulations: season
   dates, licence classes and disease requirements change annually and must be verified before hunting.</p>
   <p style="margin-top:14px;color:var(--ink-3)"><strong style="color:var(--ink-2)">Sources</strong></p>
   <ul class="src-list">
-    <li><a href="https://mywildalberta.ca/hunting/hunters-harvest.aspx">Alberta hunter harvest surveys</a>
-      — 2025 reports for elk and white-tailed deer, Forestry and Parks, March 2026</li>
-    <li><a href="https://albertaregulations.ca/huntingregs/">2026 Alberta Guide to Hunting Regulations</a>
-      — prairie, parkland, foothills, mountain and boreal season tables</li>
-    <li><a href="https://www.alberta.ca/chronic-wasting-disease-updates">Chronic Wasting Disease updates</a>
-      — surveillance results, Environment and Protected Areas, April 2026</li>
+    <li><a href="https://mywildalberta.ca/hunting/hunters-harvest.aspx">Alberta hunter harvest surveys</a>: 2025 reports for elk and white-tailed deer, Forestry and Parks, March 2026</li>
+    <li><a href="https://albertaregulations.ca/huntingregs/">2026 Alberta Guide to Hunting Regulations</a>: prairie, parkland, foothills, mountain and boreal season tables</li>
+    <li><a href="https://www.alberta.ca/chronic-wasting-disease-updates">Chronic Wasting Disease updates</a>: surveillance results, Environment and Protected Areas, April 2026</li>
     <li><a href="https://www.alberta.ca/chronic-wasting-disease-information-for-hunters">CWD information for
-      hunters</a> — submission requirements and mandatory unit list</li>
+      hunters</a>: submission requirements and mandatory unit list</li>
     <li><a href="https://www.alberta.ca/preventing-wildlife-damage">Preventing wildlife damage</a> and the
-      Wildlife Management Responder Program — agricultural conflict context</li>
+      Wildlife Management Responder Program: agricultural conflict context</li>
   </ul>
   <p style="margin-top:20px;font-size:12px;color:var(--ink-3)">Charts rendered with Chart.js. No analytics,
   no cookies, no tracking. All computation runs client-side from the embedded dataset.</p>
@@ -1458,7 +1453,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")menus.forEach(d=>d.o
 
 <script>
 /* ============================================================
-   DATASET — 2025 estimated resident harvest
+   DATASET: 2025 estimated resident harvest
    [WMU, male, female, young, total, successPct]
    ============================================================ */
 const ELK=[["102",6,24,4,35,34],["104",6,3,0,9,46],["106",0,0,0,0,0],["108",22,90,6,120,72],
@@ -1804,7 +1799,7 @@ const MOOSE23=P(`102,0,0,0,0,0;116,0,3,0,3,38;118,1,0,0,1,20;119,0,0,0,0,0;124,0
 535,2,0,0,2,4;536,54,0,0,54,48;537,35,0,0,35,56;539,12,0,0,12,43;540,2,0,0,2,24;541,12,0,0,12,37;
 542,6,0,0,6,25;544,11,0,0,11,36;728/730,45,43,14,102,64;841,9,0,0,9,66;936,7,21,1,29,38`);
 
-/* Provincial totals as published, by species and season — 2016 to 2025.
+/* Provincial totals as published, by species and season, 2016 to 2025.
    Per-unit detail is loaded for 2023–2025; earlier seasons are provincial totals only,
    read from the same annual reports. [male, female, young, total] */
 const T=(m,f,y,t)=>({m,f,y,t});
@@ -1861,7 +1856,7 @@ const CWD_NEW24=["221","247","306","505","508"];
 const CWD={tested:6819,suitable:6768,positive:654,rate:9.7,
   species:[["Mule deer",25.1,1794],["Elk",9.7,308],["Moose",4.2,164],["White-tailed deer",3.7,4477]],
   sex:[["Mule deer",29.5,18.0],["White-tailed deer",4.1,2.4]],
-  /* positive cases by sex, all four species — [species, males, females] */
+  /* positive cases by sex, all four species, [species, males, females] */
   sexPos:[["Mule deer",329,122],["White-tailed deer",138,28],["Elk",8,22],["Moose",3,4]],
   prior:{tested:2963,positive:472,rate:16.2,mule:26.8,wt:8.8,elk:3.9,moose:3.8},
   cumulative:7289};
@@ -1869,7 +1864,7 @@ const CWD={tested:6819,suitable:6768,positive:654,rate:9.7,
 const CALGARY=["212","214","216","224","232","234","300","302","303","304","305","306","308","310","312",
  "314","316","318","320","322","326","328","400","402","404","406","408","410","412","414","429"];
 
-/* named units — controlled-access and notable */
+/* named units, controlled-access and notable */
 /* Official WMU names, from the Alberta Guide to Hunting Regulations (Wildlife Regulation AR 143/97). */
 const NAMES={"102":"Pakowki","104":"Aden","106":"Verdigris","108":"Milk River Ridge","110":"Brocket",
  "112":"Lethbridge","116":"Seven Persons","118":"Forty Mile","119":"South Irvine","124":"Whitla",
@@ -1986,7 +1981,7 @@ const lum=h=>{const c=h.replace("#","");
 const textOn=h=>(h&&h[0]==="#"&&lum(h)>0.62)?"#0d1017":"#ffffff";
 const ink=()=>getComputedStyle(document.documentElement).getPropertyValue("--ink-3").trim()||"#8e8d85";
 const grid=()=>dark()?"rgba(255,255,255,.10)":"rgba(20,20,15,.10)";
-const fmt=n=>n==null?"—":n.toLocaleString();
+const fmt=n=>n==null?"-":n.toLocaleString();
 const pearson=(a,b)=>{const n=a.length,ma=a.reduce((x,y)=>x+y,0)/n,mb=b.reduce((x,y)=>x+y,0)/n;
   let c=0,va=0,vb=0;for(let i=0;i<n;i++){c+=(a[i]-ma)*(b[i]-mb);va+=(a[i]-ma)**2;vb+=(b[i]-mb)**2}
   return c/Math.sqrt(va*vb)};
@@ -1994,7 +1989,7 @@ const median=a=>{const s=[...a].sort((x,y)=>x-y);const m=s.length>>1;
   return s.length%2?s[m]:(s[m-1]+s[m])/2};
 const statTile=(lab,val,sub)=>`<div class="stat"><div class="lab">${lab}</div>
   <div class="val">${val}</div><div class="sub">${sub||""}</div></div>`;
-/* licence and disease colour keys — defined here because several sections use them */
+/* licence and disease colour keys, defined here because several sections use them */
 const TAG_COLORS={gen:C.ok,genArch:C.deer,archDraw:C.gold,draw:C.red,none:C.grey};
 const TAG_LABELS={gen:"General (rifle)",genArch:"General, archery only",
   archDraw:"Archery general, rifle draw",draw:"Draw only",none:"No season / not classified"};
@@ -2035,7 +2030,7 @@ document.getElementById("compBars").innerHTML=compRow("Elk",PROV.elk)+
   compRow("White-tailed deer",PROV.deer)+compRow("Moose",PROV.moose);
 
 /* ============================================================
-   DATA INTEGRITY — row sums vs published totals
+   DATA INTEGRITY: row sums vs published totals
    ============================================================ */
 (function(){
   let rows="",bad=0,checked=0;
@@ -2064,7 +2059,7 @@ document.getElementById("compBars").innerHTML=compRow("Elk",PROV.elk)+
     `<strong style="color:var(--ink-2)">${checked} datasets verified.</strong> `+
     (bad===0?"All row sums reconcile exactly to the published totals.":
      bad+" dataset differs, and the cause has been traced: the 2024 moose report prints 162 unit rows that "+
-     "sum to 6,354, but its own “estimated total” line reads 6,407. The gap is exactly 53 animals — "+
+     "sum to 6,354, but its own “estimated total” line reads 6,407. The gap is exactly 53 animals, "+
      "WMU 228, which appears in the 2023 and 2025 moose reports but is omitted from the 2024 table while "+
      "still being counted in that report’s total. This was confirmed by re-parsing the source PDF directly: "+
      "the row genuinely is not there. The discrepancy is in the published document, not in this "+
@@ -2134,7 +2129,7 @@ document.getElementById("compBars").innerHTML=compRow("Elk",PROV.elk)+
 })();
 
 /* ============================================================
-   2026 OUTLOOK — recency-weighted trend projection
+   2026 OUTLOOK: recency-weighted trend projection
    ============================================================ */
 let oSp="elk",oReg="all",oConf="all",outChart=null;
 function project(sp){
@@ -2199,12 +2194,12 @@ function renderOutlook(){
     statTile("Units modelled",rows.length,SHORT[oSp]+", 3 seasons each")+
     statTile("High confidence",hi.length,"stable and substantial")+
     statTile("Trending up",rising,"positive 3-season slope")+
-    statTile("Best projected odds",bestOdds?"WMU "+bestOdds.wmu:"—",
+    statTile("Best projected odds",bestOdds?"WMU "+bestOdds.wmu:"-",
       bestOdds?bestOdds.projS+"% success · "+fmt(bestOdds.proj)+" projected":"")+
-    statTile("Top projected volume",rows[0]?"WMU "+rows[0].wmu:"—",
+    statTile("Top projected volume",rows[0]?"WMU "+rows[0].wmu:"-",
       rows[0]?fmt(rows[0].proj)+" animals":"");
   document.getElementById("outlookTitle").textContent=
-    "Projected 2026 "+SHORT[oSp].toLowerCase()+" harvest — top 20 units";
+    "Projected 2026 "+SHORT[oSp].toLowerCase()+" harvest: top 20 units";
   const top=rows.slice(0,20);
   if(outChart)outChart.destroy();
   outChart=new Chart(document.getElementById("chOutlook"),{type:"bar",
@@ -2245,7 +2240,7 @@ function renderOutlook(){
       <td>${r.projS}%</td><td>${r.vol}%</td>
       <td><span class="pill" style="background:color-mix(in srgb,${CONF[r.conf]} 22%,transparent);
         color:${CONF[r.conf]}">${r.conf}</span></td>
-      <td style="text-align:left;color:var(--ink-3)">${TAG_LABELS[r.tag]||"—"}</td></tr>`).join("")+
+      <td style="text-align:left;color:var(--ink-3)">${TAG_LABELS[r.tag]||"-"}</td></tr>`).join("")+
     "</tbody>";
 }
 document.getElementById("segOutlook").addEventListener("click",e=>{
@@ -2329,9 +2324,9 @@ new Chart(document.getElementById("chTilt"),{type:"bar",
     statTile("Deer-dominant",deerSide.length+" units","of "+tiltAll.length+" analysed")+
     statTile("Elk-dominant",elkSide.length+" units","more elk than deer")+
     statTile("Most one-sided (both legal)","WMU "+extreme.wmu+(extreme.name?" "+extreme.name:""),
-      leanTxt(extreme)+" — "+(extreme.wTotal||0)+" deer vs "+(extreme.eTotal||0)+" elk")+
+      leanTxt(extreme)+": "+(extreme.wTotal||0)+" deer vs "+(extreme.eTotal||0)+" elk")+
     statTile("Most balanced","WMU "+balanced.wmu+(balanced.name?" "+balanced.name:""),
-      leanTxt(balanced)+" — "+(balanced.eTotal||0)+" elk vs "+(balanced.wTotal||0)+" deer");
+      leanTxt(balanced)+": "+(balanced.eTotal||0)+" elk vs "+(balanced.wTotal||0)+" deer");
 })();
 
 /* ============================================================
@@ -2439,7 +2434,7 @@ document.getElementById("regionalTable").innerHTML=
   <th style="cursor:default">Deer per elk</th></tr></thead><tbody>`+
   regAgg.map(r=>`<tr><td>${r.name} (${r.d}00s)</td><td>${r.n}</td><td>${fmt(r.et)}</td>
   <td>${r.es}%</td><td>${fmt(r.wt)}</td><td>${r.ws}%</td><td>${fmt(r.mt)}</td><td>${r.ms}%</td>
-  <td>${r.et?(r.wt/r.et).toFixed(1)+"×":"—"}</td></tr>`).join("")+"</tbody>";
+  <td>${r.et?(r.wt/r.et).toFixed(1)+"×":"-"}</td></tr>`).join("")+"</tbody>";
 
 /* ============================================================
    CALGARY CASE STUDY
@@ -2537,8 +2532,8 @@ document.getElementById("cwdChips").innerHTML=CWD_MANDATORY.map(w=>
 /* ============================================================
    TILE MAP
    ============================================================ */
-const GROUPS=[["1","Prairie — 100 series"],["2","Parkland — 200 series"],["3","Foothills — 300 series"],
-  ["4","Mountain — 400 series"],["5","Boreal — 500 series"],["other","Other units"]];
+const GROUPS=[["1","Prairie: 100 series"],["2","Parkland: 200 series"],["3","Foothills: 300 series"],
+  ["4","Mountain: 400 series"],["5","Boreal: 500 series"],["other","Other units"]];
 let mapMode="elkTag";
 const maxOf=f=>Math.max(...PURE.map(r=>f(r)||0));
 
@@ -2600,7 +2595,7 @@ function drawTileMap(){
     el.addEventListener("mouseenter",()=>{
       const r=BY[el.dataset.wmu];
       document.getElementById("tileTip").innerHTML=
-        `<strong>WMU ${r.wmu}</strong> · ${r.regionName} — elk ${fmt(r.eTotal)} @ ${r.eSucc}% (${
+        `<strong>WMU ${r.wmu}</strong> · ${r.regionName}, elk ${fmt(r.eTotal)} @ ${r.eSucc}% (${
         TAG_LABELS[r.eTag]}) · deer ${fmt(r.wTotal)} @ ${r.wSucc}% (${TAG_LABELS[r.wTag]}) · antlerless deer: ${
         TAG_LABELS[r.wAless]} · CWD: ${CWD_LABELS[r.cwd]}`;
     });
@@ -2674,7 +2669,7 @@ function calgaryMap(){
     <text x="313" y="246" font-size="13" font-weight="600" fill="currentColor">Calgary</text>`;
   s+=`<g transform="translate(300,560)" font-size="11">`;
   if(MOOSE_NOTE){
-    s+=`<text x="0" y="10" fill="currentColor">Moose is draw-only across this region —</text>
+    s+=`<text x="0" y="10" fill="currentColor">Moose is draw-only across this region,</text>
         <text x="0" y="26" fill="currentColor">shaded by 2025 hunter success instead.</text>`;
     GREENS.forEach((c,i)=>{s+=`<rect x="${i*20}" y="38" width="18" height="10" rx="2" fill="${c}"/>`});
     s+=`<text x="0" y="62" fill="currentColor" font-size="10">low success</text>
@@ -2790,7 +2785,7 @@ const SPC={elk:C.elk,deer:C.deer,moose:C.ok};
 function speciesColor(list){
   return list.length===1?SPC[list[0]]:C.gold;
 }
-/* when several species are selected, colour each unit by whichever species dominates it —
+/* when several species are selected, colour each unit by whichever species dominates it,
    more informative than one flat colour across the whole selection */
 function unitColor(r,list){
   if(list.length===1)return SPC[list[0]];
@@ -2834,15 +2829,15 @@ function render(){
     statTile("Units matching",set.length,spName+" · "+SEXKEY[sx].toLowerCase())+
     statTile("Animals in selection",fmt(tot),sub)+
     statTile("Est. hunters",fmt(hun),"derived from success")+
-    statTile("Median success",succs.length?median(succs)+"%":"—","of matching units")+
-    statTile("Animals per hunter",hun?(tot/hun).toFixed(2):"—","selection efficiency");
+    statTile("Median success",succs.length?median(succs)+"%":"-","of matching units")+
+    statTile("Animals per hunter",hun?(tot/hun).toFixed(2):"-","selection efficiency");
   el("emptyState").hidden=set.length>0;
   el("emptyState").innerHTML=set.length?"":
     `No units match these filters.<br><span style="font-size:13px">`+
     (list.length?`Try lowering the minimum harvest or success sliders, or clearing the search.`:
-     `No ${SHORT[stSpecies]||"species"} data is loaded for ${yr} — pick another season or species.`)+
+     `No ${SHORT[stSpecies]||"species"} data is loaded for ${yr}. Pick another season or species.`)+
     `</span>`;
-  el("topChartTitle").textContent="Top "+Math.min(25,set.length)+" units — "+
+  el("topChartTitle").textContent="Top "+Math.min(25,set.length)+" units: "+
     SEXKEY[sx].toLowerCase()+" harvest, "+spName+", "+yr;
   const top=set.slice().sort((a,b)=>b.metric-a.metric).slice(0,25);
   const spc=speciesColor(list);
@@ -2888,9 +2883,9 @@ function render(){
       plugins:{legend:{display:true,labels:{color:ink(),usePointStyle:true,boxWidth:8}}},
       scales:{x:{stacked:true,grid:{display:false},ticks:{color:ink()}},
         y:{stacked:true,beginAtZero:true,grid:{color:grid()},ticks:{color:ink()}}}})});
-  const cell=v=>v==null?'<td style="color:var(--ink-3)">—</td>':"<td>"+v.toLocaleString()+"</td>";
-  const pc=v=>v==null?'<td style="color:var(--ink-3)">—</td>':"<td>"+v+"%</td>";
-  /* cap rendered rows by default — with three species this table is 28 columns wide, and
+  const cell=v=>v==null?'<td style="color:var(--ink-3)">-</td>':"<td>"+v.toLocaleString()+"</td>";
+  const pc=v=>v==null?'<td style="color:var(--ink-3)">-</td>':"<td>"+v+"%</td>";
+  /* cap rendered rows by default, with three species this table is 28 columns wide, and
      drawing every row on every keystroke is the single heaviest thing on the page */
   const CAP=80, shown=showAllRows?set:set.slice(0,CAP);
   el("dataTable").querySelector("tbody").innerHTML=shown.map(r=>{
@@ -2939,7 +2934,7 @@ function showUnit(wmu,keep){
       const r=rowFor(sp,y),p=PFX[sp];
       const has=r&&hasData(sp,y)&&r[p+"Has"];
       html+=has?`<td>${(r[p+"Total"]||0).toLocaleString()}</td><td>${r[p+"Succ"]||0}%</td>`
-               :`<td style="color:var(--ink-3)">—</td><td style="color:var(--ink-3)">—</td>`;
+               :`<td style="color:var(--ink-3)">-</td><td style="color:var(--ink-3)">-</td>`;
     });
     html+=`</tr>`;
   });
@@ -2965,7 +2960,7 @@ function showUnit(wmu,keep){
 }
 function closeUnit(){openUnit=null;const p=el("unitPanel");p.hidden=true;p.innerHTML="";
   if(unitChart){unitChart.destroy();unitChart=null}}
-/* inline three-season sparkline per unit — totals across the selected species */
+/* inline three-season sparkline per unit, totals across the selected species */
 const SEASONS=[2023,2024,2025];
 function spark(wmu,list){
   if(!list.length)return "";
@@ -3107,7 +3102,7 @@ if(restored)setTimeout(()=>document.getElementById("dashboard")
   .scrollIntoView({behavior:"smooth",block:"start"}),300);
 
 /* ============================================================
-   ASK THE DATA — rules-based natural-language query (prototype)
+   ASK THE DATA: rules-based natural-language query (prototype)
    Parses a plain-English question into a filter spec, answers from the
    loaded data, and drives the dashboard. Structured so parseAsk() is the
    single seam a language model would replace in production.
@@ -3128,9 +3123,9 @@ function parseAsk(text){
   if(ms){p.minSucc=+ms[1];t=t.replace(ms[0]," ");}
   const mh=t.match(/(?:more than|over|at least|min(?:imum)?|>)\s*(\d{2,4})(?!\s*%)/);
   if(mh){p.minHarvest=+mh[1];t=t.replace(mh[0]," ");}
-  /* specific WMUs (3 digits) — validated against the data later */
+  /* specific WMUs (3 digits), validated against the data later */
   (t.match(/\b\d{3}\b/g)||[]).forEach(n=>p.wmus.push(n));
-  /* species — collect all mentioned (for "both") */
+  /* species, collect all mentioned (for "both") */
   if(has(/\belk\b/))p.speciesList.push("elk");
   if(has(/\b(white ?tail|whitetail|deer|buck|doe|mule)\b/))p.speciesList.push("deer");
   if(has(/\bmoose\b/))p.speciesList.push("moose");
@@ -3154,7 +3149,7 @@ function parseAsk(text){
   /* disease */
   if(has(/avoid.{0,10}(cwd|disease)|no cwd|without cwd|cwd.free|away from.{0,10}cwd/))p.cwd="avoid";
   else if(has(/cwd|chronic wasting|prion|mandatory submission|disease/))p.cwd="in";
-  /* intent — order matters */
+  /* intent, order matters */
   if(p.wmus.length>=2||has(/\bvs\b|versus|compare|difference between|better than| or (?=\d)/))p.intent="compare";
   else if(p.wmus.length===1&&!has(/best|top|most|highest|which/))p.intent="unit";
   else if(has(/how many|total number|combined|altogether|sum of|on average|average|typical|overall/))p.intent="aggregate";
@@ -3229,7 +3224,7 @@ function answerAsk(text){
     let body="";
     specs.forEach(s=>{const kk=PFX[s];
       body+=`<tr><td>${SHORT[s]}</td>`+valid.map(w=>{const r=model.by[w];
-        return `<td>${r&&r[kk+"Has"]?r[kk+"Total"]+" @ "+r[kk+"Succ"]+"%":"—"}</td>`;}).join("")+"</tr>";});
+        return `<td>${r&&r[kk+"Has"]?r[kk+"Total"]+" @ "+r[kk+"Succ"]+"%":"-"}</td>`;}).join("")+"</tr>";});
     body+=`<tr><td>Elk licence</td>`+valid.map(w=>`<td>${TAG_LABELS[model.by[w].eTag].split(" (")[0]}</td>`).join("")+"</tr>";
     el("fSearch").value="";drive(specs[0],p,"metric",0,"total");showUnit(valid[0]);
     say(`Comparing ${valid.join(", ")} (${yr}):
@@ -3243,7 +3238,7 @@ function answerAsk(text){
     el("fSearch").value=w;sortKey="metric";render();showUnit(w);
     const parts=["elk","deer","moose"].map(s=>{const kk=PFX[s];
       return r[kk+"Has"]&&r[kk+"Total"]!=null?`${SHORT[s]} ${r[kk+"Total"]} @ ${r[kk+"Succ"]}%`:null;}).filter(Boolean);
-    say(`<strong>WMU ${w}</strong>${r.name?" · "+r.name:""} — ${r.regionName} region, ${yr}.
+    say(`<strong>WMU ${w}</strong>${r.name?" · "+r.name:""}: ${r.regionName} region, ${yr}.
       ${parts.join(" · ")}. Elk licence ${TAG_LABELS[r.eTag]}; deer ${TAG_LABELS[r.wTag]}${
       CWD_MANDATORY.includes(w)?"; CWD head submission mandatory":""}.
       <div class="ask-follow">Opened below with full multi-season detail.</div>`);
@@ -3283,8 +3278,7 @@ function answerAsk(text){
     say(`${SHORT[sp]} units ${p.intent==="declining"?"declining":"growing"} fastest 2023 → 2025${
       crit.length?", "+crit.join(", "):""} (units with 20+ animals in 2023):
       <table class="ask-rank">${rk}</table>
-      <div class="ask-follow">Harvest change is often a tag-allocation signal more than an animal-count one —
-      see the seasons section.</div>`);
+      <div class="ask-follow">Harvest change is often a tag-allocation signal more than an animal-count one. See the seasons section.</div>`);
     return;
   }
   /* ---- LOW PRESSURE / VALUE ---- */
@@ -3313,9 +3307,9 @@ function answerAsk(text){
     const rk=dd.map(r=>`<tr><td>${r.wmu}${r.name?" "+r.name:""}</td>
       <td>${r[k+"MaleShare"]}% male</td><td>${fmt(r[k+"Total"])} taken</td></tr>`).join("");
     say(`Where antlerless ${SHORT[sp].toLowerCase()} are most underharvested${crit.length?" "+crit.join(", "):""}
-      (${yr}) — ranked by how male-skewed the harvest is:
+      (${yr}), ranked by how male-skewed the harvest is:
       <table class="ask-rank">${rk}</table>
-      <div class="ask-follow">Antlered animals dominate despite antlerless tags being available — the surplus
+      <div class="ask-follow">Antlered animals dominate despite antlerless tags being available: the surplus
       behind crop-damage complaints. Dashboard set to antlerless ${SHORT[sp].toLowerCase()}.</div>`);
     return;
   }
@@ -3330,7 +3324,7 @@ function answerAsk(text){
   drive(sp,p,metric==="success"?"success":"metric",metric==="success"?15:0,
     p.sex&&p.sex!=="antlerless"?p.sex:"total");
   if(!top.length){say(`No ${SHORT[sp].toLowerCase()} units match ${crit.join(", ")||"that"} in ${yr}.
-    Try loosening the criteria — drop the region or the licence filter.`);return;}
+    Try loosening the criteria: drop the region or the licence filter.`);return;}
   const rk=top.map(r=>`<tr><td>${r.wmu}${r.name?" "+r.name:""}</td>
     <td>${r[k+"Succ"]}% success</td><td>${fmt(r[k+"Total"])} taken · ${licLabelFor(sp,r)}</td></tr>`).join("");
   say(`Top ${SHORT[sp].toLowerCase()} units by ${metric==="success"?"highest hunter success":"most harvested"}${
