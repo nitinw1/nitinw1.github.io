@@ -3,13 +3,14 @@
   document.documentElement.classList.add('js');
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  if(new URLSearchParams(location.search).get('sent')==='1'){var ft=document.getElementById('formThanks'); if(ft) ft.hidden=false;}
   document.getElementById('year').textContent = new Date().getFullYear();
 
   var toggle = document.getElementById('themeToggle');
   function syncToggle() {
     var dark = document.documentElement.getAttribute('data-theme') === 'dark';
-    toggle.setAttribute('aria-pressed', dark ? 'false' : 'true');
     toggle.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+    var tc=document.querySelector('meta[name="theme-color"]'); if(tc) tc.setAttribute('content', dark ? '#0d1017' : '#f7f8fb');
   }
   syncToggle();
   toggle.addEventListener('click', function () {
@@ -29,7 +30,7 @@
     var mid = window.scrollY + window.innerHeight / 2;
     var cur = null;
     sections.forEach(function (s) { if (s.offsetTop <= mid) cur = s.id; });
-    dockLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-sec') === cur); });
+    dockLinks.forEach(function (a) { var on=a.getAttribute('data-sec')===cur; a.classList.toggle('active', on); if(on) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
     ticking = false;
   }
   window.addEventListener('scroll', function () {
