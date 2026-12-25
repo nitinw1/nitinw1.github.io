@@ -114,7 +114,7 @@ nav#nav.scrolled{border-color:var(--border)}
 .tl-item ul li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
 .highlight{color:var(--text);font-weight:600}
 
-.port-grid{grid-template-columns:repeat(3,1fr)}
+.port-grid{grid-template-columns:repeat(3,1fr);align-items:start}
 @media(max-width:860px){.port-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.port-grid{grid-template-columns:1fr}}
 .proj{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:block;transition:transform var(--t-base) var(--ease-enter),border-color var(--t-fast) var(--ease-enter)}
