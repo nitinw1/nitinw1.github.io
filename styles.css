@@ -252,3 +252,100 @@ html[data-theme="light"] .monogram{box-shadow:0 0 0 1px var(--border),0 14px 30p
   .proj.featured .shot{width:72%}
 }
 .proj .tag{align-self:flex-start}
+
+/* Featured card responsive fix, Dec 25 2026: full width at every size.
+   Previously 561-860px left it in one of two columns (narrow text wall,
+   tall row, void beside it), and a cached old stylesheet with new HTML
+   left it in one of three columns. */
+.proj.featured{grid-column:1/-1;min-width:0}
+.proj.featured .body,.proj.featured .thumb{min-width:0}
+.proj.featured .shot{width:min(58%,260px);max-width:260px;height:auto;object-fit:contain}
+@media(min-width:641px){
+  .proj.featured{display:grid;grid-template-columns:1.08fr 1fr}
+  .proj.featured .thumb{aspect-ratio:auto;height:100%;min-height:320px;border-bottom:none;border-right:1px solid var(--border)}
+  .proj.featured .thumb img{width:100%;height:100%;object-fit:cover}
+  .proj.featured .body{padding:28px 30px;display:flex;flex-direction:column;justify-content:center}
+}
+@media(min-width:641px) and (max-width:860px){
+  .proj.featured{grid-template-columns:1fr 1fr}
+  .proj.featured .body{padding:24px 24px}
+  .proj.featured h3{font-size:19px}
+  .proj.featured .shot{width:min(70%,220px)}
+}
+@media(max-width:640px){
+  .proj.featured{display:flex;flex-direction:column}
+  .proj.featured .thumb{aspect-ratio:16/9;height:auto;border-right:none;border-bottom:1px solid var(--border)}
+  .proj.featured .shot{width:min(72%,240px)}
+}
+/* 641-860: banner image on top, wide copy below. Side-by-side there
+   cropped the landscape screenshot into a portrait slice. */
+@media(min-width:641px) and (max-width:860px){
+  .proj.featured{display:flex;flex-direction:column}
+  .proj.featured .thumb{aspect-ratio:21/9;height:auto;min-height:0;border-right:none;border-bottom:1px solid var(--border)}
+  .proj.featured .body{padding:24px 28px 28px}
+  .proj.featured .body p{max-width:68ch}
+  .proj.featured .shot{width:min(46%,240px)}
+}
+
+/* Mobile-main swap + 10 more passes, Dec 25 2026.
+   Main image is now plant-balance-mobile.jpg (1160x500, clean direct
+   screenshot). The photo-of-screen desktop shot is removed: duplicate
+   view, moire and washed colour undercut the card. */
+/* Pass 1 layout: wider image column, full width at every size, no void. */
+@media(min-width:861px){
+  .proj.featured{grid-template-columns:1.42fr 1fr}
+  .proj.featured .thumb{min-height:0}
+}
+/* Pass 2 spacing: calmer featured padding, grid rhythm under it. */
+@media(min-width:861px){.proj.featured .body{padding:34px 34px 34px 32px}}
+.port-grid{gap:22px}
+/* Pass 3 typography: featured title scales, copy measure tightened. */
+.proj.featured h3{font-size:clamp(19px,2.2vw,23px);line-height:1.28;text-wrap:balance}
+.proj.featured .body p{font-size:14.5px;line-height:1.62;max-width:54ch}
+.proj.featured .tag{letter-spacing:.06em}
+/* Pass 4 image treatment: contain, never cropped. Thumb background
+   matches the screenshot corner colour (#151515) so letterbox bands
+   read as part of the screenshot, not empty space. */
+.proj.featured .thumb{background:#151515}
+.proj.featured .thumb img{object-fit:contain;filter:saturate(1.03) contrast(1.02)}
+/* Pass 5 hover: gentle image scale inside the frame, card lift only
+   on linked cards stays as before. */
+@media(hover:hover) and (pointer:fine){
+  .proj.featured:hover{border-color:var(--accent)}
+  .proj.featured:hover .thumb img{transform:scale(1.015)}
+}
+/* Pass 6 phone: exact image aspect, zero crop, tighter body. */
+@media(max-width:640px){
+  .proj.featured .thumb{aspect-ratio:1160/500}
+  .proj.featured .body{padding:20px 20px 22px}
+  .proj.featured h3{font-size:19px}
+}
+/* Pass 7 tablet 641-860: banner at exact image aspect, wide copy. */
+@media(min-width:641px) and (max-width:860px){
+  .proj.featured .thumb{aspect-ratio:1160/500}
+  .proj.featured .body{padding:24px 28px 26px}
+  .proj.featured .body p{max-width:66ch}
+}
+/* Pass 8 light theme: dark screenshot panel stays dark by design,
+   card shadow and tag pill keep contrast on white. */
+html[data-theme="light"] .proj.featured{box-shadow:0 1px 2px rgba(16,24,40,.05),0 18px 40px rgba(16,24,40,.12)}
+html[data-theme="light"] .proj.featured .thumb{background:#151515}
+/* Pass 9 motion: transform-only image transition, reduced-motion
+   global rule already kills it; reveal stagger unchanged. */
+.proj.featured .thumb img{transition:transform var(--t-slow) var(--ease-enter)}
+/* Pass 10 adversarial guards: no overflow from long tag or title,
+   image cannot exceed its frame at any width. */
+.proj.featured,.proj.featured .body,.proj.featured .thumb{min-width:0;max-width:100%}
+.proj.featured .thumb img{max-width:100%;max-height:100%}
+/* Pass 1 revised after visual check: side-by-side letterboxed the
+   2.32:1 screenshot into dark bands. Stacked banner instead, image
+   full width at natural aspect, copy in two columns below. */
+@media(min-width:861px){
+  .proj.featured{display:flex;flex-direction:column}
+  .proj.featured .thumb{aspect-ratio:1160/500;height:auto;border-right:none;border-bottom:1px solid var(--border)}
+  .proj.featured .thumb img{width:100%;height:100%;object-fit:cover}
+  .proj.featured .body{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;padding:26px 32px 30px}
+  .proj.featured .tag{grid-column:1/-1;justify-self:start}
+  .proj.featured h3{grid-column:1/-1;margin-top:12px}
+  .proj.featured .body p{margin-top:10px;max-width:none}
+}
