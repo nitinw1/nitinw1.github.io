@@ -178,3 +178,77 @@ html.js .reveal.show{opacity:1;transform:none;transition:opacity var(--t-slow) v
 @media(max-width:340px){.dock a{font-size:11px;padding:0 2px}}
 
 .about-grid p a{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* Slick polish passes, Dec 25 2026 */
+/* Pass 1: featured hierarchy. Digital Daily Log spans two columns, WMU sits beside it. */
+.port-grid{gap:22px}
+@media(min-width:861px){
+  .proj.featured{grid-column:span 2}
+  .proj.featured .thumb{aspect-ratio:21/9}
+  .proj.featured .body{padding:24px 28px 28px}
+  .proj.featured h3{font-size:21px;letter-spacing:-.01em}
+  .proj.featured .body p{max-width:62ch}
+}
+/* Pass 2: card typography. Smaller body copy, tag as pill, tighter titles. */
+.proj .body{padding:20px 22px 22px}
+.proj .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.07em;line-height:1.5;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.proj h3{font-size:16.5px;line-height:1.35;letter-spacing:-.01em;margin-top:12px}
+.proj .body p{color:var(--muted);font-size:14.5px;line-height:1.65;margin-top:8px}
+/* Pass 3: image treatment. Hairline under thumbs, framed mobile shot, no inline style. */
+.proj .thumb{border-bottom:1px solid var(--border)}
+.proj .shot{width:100%;height:auto;display:block;border-radius:12px;margin-top:16px;border:1px solid var(--border)}
+/* Pass 4: section rhythm. Eyebrow rule, tighter sub spacing, balanced titles. */
+.eyebrow{display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:2px;border-radius:2px;background:var(--accent)}
+.section-sub{margin-bottom:36px}
+h2.section-title{text-wrap:balance}
+/* Pass 5: hover and focus depth on cards. */
+.proj{transition:transform var(--t-base) var(--ease-enter),border-color var(--t-fast) var(--ease-enter),box-shadow var(--t-base) var(--ease-enter)}
+@media(hover:hover) and (pointer:fine){
+  a.proj:hover{transform:translateY(-5px);box-shadow:0 2px 4px rgba(0,0,0,.18),0 20px 44px rgba(0,0,0,.32)}
+  .proj.featured:hover{border-color:var(--border)}
+}
+a.proj:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* Pass 6: reveal stagger in portfolio, live pulse on availability dot. */
+html.js .port-grid .reveal:nth-child(2){transition-delay:60ms}
+html.js .port-grid .reveal:nth-child(3){transition-delay:120ms}
+html.js .port-grid .reveal:nth-child(4){transition-delay:60ms}
+.avail .pulse{box-shadow:0 0 0 0 rgba(22,163,74,.45);animation:pulse 2.4s var(--ease-enter) infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 7px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+/* Pass 7: hero polish. Meta divider, avatar ring, lead balance. */
+.hero-meta{border-top:1px solid var(--border);padding-top:22px}
+.monogram{box-shadow:0 0 0 1px var(--border),0 14px 34px rgba(0,0,0,.30)}
+.hero p.lead{text-wrap:pretty}
+/* Pass 8: phone tightening. */
+@media(max-width:560px){
+  section{padding:60px 0}
+  .wrap{padding:0 20px}
+  .card{padding:22px}
+  .proj .body{padding:18px 20px 20px}
+  .proj.featured h3{font-size:18px}
+  .hero{padding:48px 0 56px}
+  .hero-meta{gap:18px}
+}
+/* Pass 9: light theme depth so pills and cards do not wash out. */
+html[data-theme="light"] .proj{box-shadow:0 1px 2px rgba(16,24,40,.05),0 14px 34px rgba(16,24,40,.09)}
+html[data-theme="light"] .proj .tag{background:#e3e7fd;color:#3730a3}
+html[data-theme="light"] .monogram{box-shadow:0 0 0 1px var(--border),0 14px 30px rgba(16,24,40,.16)}
+/* Pass 10: adversarial fixes. Wrapped tag pill on phone, reduced motion kills pulse. */
+@media(max-width:560px){.proj .tag{border-radius:14px;font-size:10.5px}}
+@media(prefers-reduced-motion:reduce){.avail .pulse{animation:none}}
+
+/* Portfolio redesign: featured horizontal, equal rows, single-line chips */
+.port-grid{align-items:stretch}
+.proj{display:flex;flex-direction:column;height:100%}
+.proj .body{flex:1}
+.proj .tag{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@media(min-width:861px){
+  .proj.featured{grid-column:1/-1;display:grid;grid-template-columns:1.12fr 1fr}
+  .proj.featured .thumb{aspect-ratio:auto;height:100%;border-bottom:none;border-right:1px solid var(--border)}
+  .proj.featured .body{padding:30px 32px;display:flex;flex-direction:column;justify-content:center}
+  .proj.featured .shot{width:58%;margin-top:18px}
+}
+@media(max-width:860px){
+  .proj.featured .shot{width:72%}
+}
+.proj .tag{align-self:flex-start}
